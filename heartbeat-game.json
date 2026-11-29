@@ -1,22 +1,22 @@
 {
   "name": "SCDA (heartbeat)",
   "game": "heartbeat",
-  "version": "1.2",
-  "url": "https://github.com/REALSYNCADE/SCDA-Launcher/releases/download/heartbeat-1.2/scda-heartbeat-1.2.zip",
-  "image": "scda-heartbeat-1.2.zip",
-  "size": 1281108069,
-  "sha256": "18a1de84032f6f2dbc990a09df109c3354ddbfc6042c910627aaff6ce9c2585b",
-  "files": 1639,
-  "unpacked": 2355382506,
+  "version": "1.4",
+  "url": "https://github.com/REALSYNCADE/SCDA-Launcher/releases/download/heartbeat-1.4/scda-heartbeat-1.4.zip",
+  "image": "scda-heartbeat-1.4.zip",
+  "size": 1311863890,
+  "sha256": "0713f41fb08fd1976c94728949eee495192531d8d498936ed6c31e86174a8963",
+  "files": 1655,
+  "unpacked": 2437399979,
   "exe_sha256": "3dc55a59478a8eacd74411225b30127efa060ed17b667fd7201d38b56cc3056a",
   "markers": [
     "System/SCDA_Online.exe",
     "Packages/MapPaths.ini",
     "Packages/01/MapsPC"
   ],
-  "notes": "Splinter Cell: Double Agent -- the heartbeat game 1.2: every file of the operator's SCDA-Online archive unchanged except the lobby page and the menu texts (a host-only 'Ranked: On / Off' row), the map list and the spy meshes (the female spy's HOLSTER bone, so her grenades thrown in the air no longer fall at the map's origin), plus RankedStyle (two rounds with a side swap), TravelGate, NetGrace, NoSelfKick and EngineGuard in System, and Kinshasa and Secret Base as the Community Edition main channel ships them. A separate game in its own folder; the launcher never patches it.",
-  "files_manifest": "scda-heartbeat-1.2.files.json",
-  "files_manifest_url": "https://github.com/REALSYNCADE/SCDA-Launcher/releases/download/heartbeat-1.2/scda-heartbeat-1.2.files.json",
-  "files_manifest_sha256": "67eb9c3749edec065a16a624cadc0e2767de30c840f4c07ffcc15d1bf3f4459e",
-  "files_manifest_size": 290029
+  "notes": "Splinter Cell: Double Agent -- the heartbeat game 1.4: every file of the operator's SCDA-Online archive unchanged except the lobby page and the menu texts (a host-only 'Ranked: On / Off' row), the map list, the spy meshes (the female spy's HOLSTER bone and her breath sound), and the suit menu, the suit movies and SC4Specific.u (a seventh spy suit, 'Spy - Breacher', with its packages and SkinRows in System), plus RankedStyle (two rounds with a side swap), TravelGate, NetGrace, NoSelfKick, EngineGuard, PadPlug (controller hot-plug) and RollFix in System, Kinshasa and Secret Base as the Community Edition main channel ships them, and ExeFeatures (the 144 fps update: no online fps ceiling from Enhanced.asi, mouse turning that keeps its feel at any frame rate and polling rate, no merc slow-down on direction changes above 60 fps, and a host send budget for high-fps hosts; settings in System\\ExeFeatures.ini). The executable is unchanged. A separate game in its own folder; the launcher never patches it.",
+  "files_manifest": "scda-heartbeat-1.4.files.json",
+  "files_manifest_url": "https://github.com/REALSYNCADE/SCDA-Launcher/releases/download/heartbeat-1.4/scda-heartbeat-1.4.files.json",
+  "files_manifest_sha256": "159bb339d6255da88f3f019bf0c4c21a20e0b8c2787adf33ebef7e1e71d4db68",
+  "files_manifest_size": 295912
 }
