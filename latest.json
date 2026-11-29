@@ -1,11 +1,11 @@
 {
   "track": "experimental",
-  "version": "2026.11.24-x95",
-  "bundle_url": "https://github.com/REALSYNCADE/SCDA-Launcher/releases/download/exp-v2026.11.24-x95/scda-ce-exp-2026.11.24-x95.scdaupd",
-  "sha256": "e7c8e6fcc18f843be1485bd2503d2d64864c6b955c3725ec8979aa23fe3d5970",
-  "size": 618478367,
-  "notes": "Hotfix on x94. Headshots now play a proper headshot sound for the killer and the victim (x94 played the \"file returned\" announcement). Sam Fisher skins carry their real names: HQ, Shanghai, Drysuit, Snow Drysuit and Cozumel. Browsing the skin menus no longer changes your skin: opening a skin family or a merc colour page only opens it, you pick the version inside (since x91 just opening a page could switch you to its first version; check your skin once after updating). The killcam now shows the killer's own merc skin instead of the old level-3 merc. Every player in a match needs this version.",
-  "released": "2026-11-24T07:36:51Z",
+  "version": "2026.11.29-x95",
+  "bundle_url": "https://github.com/REALSYNCADE/SCDA-Launcher/releases/download/exp-v2026.11.29-x95/scda-ce-exp-2026.11.29-x95.scdaupd",
+  "sha256": "a20e62b28ab63984fb64b902a9ac77e5b666f23794c33f1ba0bd01da1771538c",
+  "size": 618478221,
+  "notes": "Republish of x95 (same files) so it works beside Community Edition 2026.10.11-12, which now ships the ranked swap, the round-change, disconnect and crash fixes and the 144 fps update: on Experimental your x95 versions stay in use.",
+  "released": "2026-11-29T19:55:02Z",
   "addons": [
     {
       "code": "NETGRC",
